@@ -1,0 +1,125 @@
+/*--------------------------------Reset CSS---------------------------------*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #39a6d1;
+    background: linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    min-height: 100vh;
+    color: white;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+/*------------------------------Header CSS---------------------------------*/
+header {
+    /* background-color: rgb(111, 169, 111); */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    font-size: 50px;
+    font-weight: 700;
+    background: #58c322;
+    background: linear-gradient(0deg, rgba(88, 195, 34, 1) 0%, rgba(253, 187, 45, 1) 100%);
+    background-clip: text;
+    color: transparent;
+}
+nav ul{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+
+}
+nav a{
+    text-decoration: none;
+    color: white;
+    
+}
+.button{
+    background-color: rgb(132, 234, 132);
+    color: rgb(45, 3, 3);
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: rgba(17, 17, 26, 0.1) 0px 8px 24px, rgba(17, 17, 26, 0.1) 0px 16px 56px, rgba(17, 17, 26, 0.1) 0px 24px 80px;}
+
+/*------------------------------Main---------------------------------*/
+main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.image_container{
+    height: 600px;
+    width: 600px;
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.content h1{
+    font-size: 60px;
+}
+
+.content h1 span{
+    background: linear-gradient(0deg, rgba(88, 195, 34, 1) 0%, rgba(253, 187, 45, 1) 100%);
+    background-clip: text;
+    color: transparent;
+
+}
+
+.content p:nth-of-type(1) {
+    color: rgb(181, 228, 87);
+    font-size: 35px;
+    
+}
+
+.content p:nth-of-type(2) {
+    color: rgb(156, 218, 32);
+    font-size: 25px;
+}
+
+.readMore{
+    background: transparent;
+    border:2px solid rgb(132, 234, 132) ;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.start:hover{
+    transform: translateY(-3px);   
+}
+
+/* pseudo */
+.readMore::before{
+    content: "";
+    position: absolute;
+    background: rgb(132, 234, 132);
+    width: 0%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    transition: all 0.3s;
+    z-index: -1;
+}
+
+.readMore:hover::before{
+    width: 100%;
+}
+
